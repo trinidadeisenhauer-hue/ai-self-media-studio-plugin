@@ -1,0 +1,34 @@
+{
+  "name": "ai-self-media-studio",
+  "version": "0.1.0",
+  "description": "Codex plugin for running a Chinese AI self-media studio workflow: daily AI news intake, topic screening, platform mapping, Xiaohongshu packages, WeChat public-account drafts, short-video scripts, status tracking, and read-back verification.",
+  "author": {
+    "name": "AI Self Media Studio"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ai",
+    "self-media",
+    "xiaohongshu",
+    "wechat",
+    "short-video",
+    "content-workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI 自媒体工作室",
+    "shortDescription": "Run AI news intake, topic selection, and multi-platform content production.",
+    "longDescription": "A portable Codex workflow package for operating an AI self-media studio. It bundles directory templates, source verification rules, daily briefing procedures, platform-mapping rules, Xiaohongshu full-chain automation policy, WeChat public-account content workflow, short-video script workflow, status reporting rules, and validation scripts.",
+    "developerName": "AI Self Media Studio",
+    "category": "Productivity",
+    "capabilities": [
+      "Write",
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "初始化一个 AI 自媒体工作室目录",
+      "执行今天的 AI 情报晨间主流程",
+      "把已确认选题转成小红书、公众号和短视频内容"
+    ]
+  }
+}
